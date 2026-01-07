@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Management - CCNA MCQ Master</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="glass-bg"></div>
+    <div class="container">
+        <header>
+            <div class="back-link">
+                <a href="../index.html">← بيومي في الجيب</a>
+            </div>
+            <h1>Network Management <span>Mastery</span></h1>
+            <p>CCNA v7.0 Enterprise Networking, Security, and Automation</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <span id="score">0</span>
+                    <label>Correct</label>
+                </div>
+                <div class="stat-item">
+                    <span id="total-answered">0</span>
+                    <label>Answered</label>
+                </div>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+        </header>
+
+        <main id="quiz-container">
+            <!-- Questions will be injected here -->
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Network Management Tool - Inspired by ITExamAnswers</p>
+        </footer>
+    </div>
+
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script src="questions.js"></script>
+    <script>const allQuestions = questions;</script>
+    <script src="app.js"></script>
+</body>
+
+</html>
